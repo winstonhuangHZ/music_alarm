@@ -91,3 +91,14 @@ Music Alarm 是一个面向 macOS 的本地音乐闹钟。当前版本的核心�
 ## 版本约定
 
 每个可独立验证的阶段都会增加版本号并单独提交、推送，但不会自动发布 Release。当前开发版本由 `VERSION` 文件维护，并同步到 `Info.plist`。
+
+
+## 支持项目
+
+如果这个项目对您有帮助，欢迎自愿支持我的工作。
+
+![Bitcoin 打赏二维码](assets/bitcoin-support.png)
+
+Bitcoin 地址：`bc1qefmn3yq5gyyjq38yxhln34adcv46wmsx4ervvs`
+
+[使用 Bitcoin 钱包打赏](bitcoin:bc1qefmn3yq5gyyjq38yxhln34adcv46wmsx4ervvs)
